@@ -2,7 +2,7 @@
 
 **Ask questions. Explore documents. Find answers.**
 
-DocMind is an AI-powered document question-answering application built with Retrieval-Augmented Generation (RAG). It allows users to upload multiple PDF documents, ask questions about their content, and receive context-aware answers grounded in the uploaded files.
+DocMind is an AI-powered document question-answering application built with **Retrieval-Augmented Generation (RAG)**. It allows users to upload multiple PDF documents, ask questions about their content, and receive context-aware answers grounded in the uploaded files.
 
 Instead of searching through documents manually, DocMind retrieves relevant information and uses Google Gemini to generate answers, with references to the original documents.
 
@@ -18,6 +18,16 @@ Instead of searching through documents manually, DocMind retrieves relevant info
 - Generate answers with Google Gemini.
 - Display source documents, page numbers, and similarity scores.
 - Process uploaded files in memory without saving them to disk.
+
+## 🛠️ Built With
+
+- Python
+- FastAPI
+- Google Gemini
+- FAISS
+- NumPy
+- PyMuPDF
+- HTML, CSS, JavaScript
 
 ## 📁 Project Structure
 
@@ -68,7 +78,7 @@ git clone https://github.com/rosaraad/docmind-multi-rag.git
 cd docmind-multi-rag
 ```
 
-### 2. Create and Activate a Virtual Environment
+**2. Create and Activate a Virtual Environment**
 
 ```bash
 python3 -m venv .venv
@@ -81,22 +91,22 @@ For Windows:
 .venv\Scripts\activate
 ```
 
-### 3. Install Dependencies
+**3. Install Dependencies**
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## 🚀 Run Locally
+**4. Run Locally**
 
 ```bash
-python3 app.py
+uvicorn app:app --reload
 ```
 
 Open your browser at:
 
 ```text
-http://127.0.0.1:5000
+http://127.0.0.1:8000
 ```
 
 ## 📓 Educational Notebook
