@@ -1,6 +1,10 @@
-Flask
+fastapi
+uvicorn
+python-multipart
+itsdangerous
+jinja2
+werkzeug
 google-genai
 PyMuPDF
 faiss-cpu
 numpy
-gunicorn
