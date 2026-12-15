@@ -55,19 +55,43 @@ docmind-multi-rag/
 
 ```text
 PDF Documents
-      ↓
+     ↓
 Text Extraction
-      ↓
+     ↓
 Text Chunking
-      ↓
+     ↓
 Embedding Generation
-      ↓
+     ↓
 FAISS Retrieval
-      ↓
+     ↓
 Gemini Answer Generation
-      ↓
+     ↓
 Answer + Sources
 ```
+
+## 📊 RAG Evaluation
+
+The RAG system was evaluated using **Ragas** to measure the quality of generated answers and retrieved contexts.
+
+Three evaluation metrics were used:
+
+- **Faithfulness:** Measures how well the generated answer is supported by the retrieved context, helping identify unsupported or hallucinated claims.
+- **Context Precision:** Measures whether the retrieved contexts are relevant to answering the question and appear in a useful ranking.
+- **Context Recall:** Measures how much of the information required by the reference answer is covered by the retrieved contexts.
+
+### Evaluation Results
+
+The initial evaluation was performed on **33 answerable question samples**.
+
+| Metric | Score |
+|---|---:|
+| Faithfulness | 0.8962 |
+| Context Precision | 0.9192 |
+| Context Recall | 1.0000 |
+
+These results indicate that the system achieved high context relevance and coverage, while most generated answers were supported by the retrieved information.
+
+*Note: These are preliminary evaluation results based on 33 samples.*
 
 ## 🚀 Getting Started
 

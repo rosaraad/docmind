@@ -95,6 +95,7 @@ async def upload_files(
 ):
     workspace = get_workspace(request)
     uploaded = []
+    duplicates = []
     errors = []
     total_size = 0
 
@@ -118,26 +119,21 @@ async def upload_files(
             errors.append(f"{filename}: حجم فایل بیشتر از ۲۵ مگابایت است.")
             continue
 
-        if total_size + len(data) > MAX_FILE_SIZE:
-            errors.append("حجم کل فایل‌های انتخاب‌شده بیشتر از ۲۵ مگابایت است.")
-            continue
-
-        total_size += len(data)
-
-        original_name = Path(filename).stem
-        extension = Path(filename).suffix
-        counter = 1
-
         with WORKSPACES_LOCK:
-            while filename in workspace:
-                filename = f"{original_name}_{counter}{extension}"
-                counter += 1
+            if filename in workspace:
+                duplicates.append(filename)
+                continue
+
+            if total_size + len(data) > MAX_FILE_SIZE:
+                errors.append("حجم کل فایل‌های انتخاب‌شده بیشتر از ۲۵ مگابایت است.")
+                continue
 
             workspace[filename] = data
 
+        total_size += len(data)
         uploaded.append(filename)
 
-    if not uploaded and not errors:
+    if not uploaded and not duplicates and not errors:
         return JSONResponse(
             {"error": "لطفاً حداقل یک فایل انتخاب کنید."},
             status_code=400
@@ -145,6 +141,7 @@ async def upload_files(
 
     return {
         "uploaded": uploaded,
+        "duplicates": duplicates,
         "files": get_uploaded_files(request),
         "errors": errors
     }

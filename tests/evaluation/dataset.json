@@ -1,0 +1,325 @@
+
+[
+    {
+        "question": "هری پاتر در کودکی با چه کسانی زندگی می‌کرد؟",
+        "ground_truth": "هری با خاله، شوهرخاله و پسرخاله‌اش زندگی می‌کرد.",
+        "question_type": "factual",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "هری در چه سنی متوجه شد که یک جادوگر است؟",
+        "ground_truth": "هری در یازده‌سالگی متوجه شد که یک جادوگر است.",
+        "question_type": "factual",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "نام مدرسه جادوگری هری چه بود؟",
+        "ground_truth": "نام مدرسه جادوگری هری هاگوارتز بود.",
+        "question_type": "factual",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "چه اتفاقی باعث شد هری با دنیای جادوگری آشنا شود؟",
+        "ground_truth": "در یازده‌سالگی نامه‌ای از مدرسه هاگوارتز برای هری فرستاده شد و او از طریق آن با دنیای جادوگری آشنا شد.",
+        "question_type": "factual",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "هاگوارتز چه نوع مدرسه‌ای است؟",
+        "ground_truth": "هاگوارتز مدرسه‌ای مخصوص کودکان و نوجوانان جادوگر است که در آن مهارت‌های مختلف جادوگری آموزش داده می‌شود.",
+        "question_type": "factual",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "دانش‌آموزان در هاگوارتز چه چیزهایی یاد می‌گیرند؟",
+        "ground_truth": "آن‌ها جادو کردن، ساخت معجون‌های جادویی، دفاع در برابر جادوی سیاه و استفاده از چوب‌دستی را یاد می‌گیرند.",
+        "question_type": "factual",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "هاگوارتز در چه مکانی قرار دارد؟",
+        "ground_truth": "هاگوارتز در یک قلعه بزرگ و اسرارآمیز قرار دارد.",
+        "question_type": "factual",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "چه بخش‌هایی در مدرسه هاگوارتز وجود دارد؟",
+        "ground_truth": "هاگوارتز بخش‌هایی مانند کلاس‌های جادو، کتابخانه، سالن غذاخوری بزرگ و خوابگاه‌های دانش‌آموزی دارد.",
+        "question_type": "factual",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "نام دو دوست صمیمی هری چیست؟",
+        "ground_truth": "دو دوست صمیمی هری ران ویزلی و هرماینی گرنجر هستند.",
+        "question_type": "factual",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "ران ویزلی چه ویژگی‌هایی دارد؟",
+        "ground_truth": "ران پسری مهربان است و از یک خانواده جادوگر می‌آید.",
+        "question_type": "factual",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "هرماینی گرنجر به چه ویژگی‌هایی معروف است؟",
+        "ground_truth": "هرماینی دختری بسیار باهوش است که به مطالعه و یادگیری جادو علاقه دارد.",
+        "question_type": "factual",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "هری در کدام گروه هاگوارتز قرار گرفت؟",
+        "ground_truth": "هری در گروه گریفیندور قرار گرفت.",
+        "question_type": "factual",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "گروه گریفیندور به چه ویژگی‌هایی معروف است؟",
+        "ground_truth": "گریفیندور به شجاعت و جسارت معروف است.",
+        "question_type": "factual",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "نام جادوگر تاریکی که دشمن اصلی هری است چیست؟",
+        "ground_truth": "نام این جادوگر لرد ولدمورت است.",
+        "question_type": "factual",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "هدف ولدمورت از استفاده از جادوی سیاه چیست؟",
+        "ground_truth": "او می‌خواهد با استفاده از جادوی سیاه بر دنیای جادوگری حکومت کند.",
+        "question_type": "factual",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "ولدمورت برای رسیدن به قدرت چه روشی را انتخاب می‌کند؟",
+        "ground_truth": "او از بین بردن افرادی را که در برابرش ایستادگی می‌کنند، راه رسیدن به قدرت می‌داند.",
+        "question_type": "factual",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "هری در کودکی چه چیزی درباره پدر و مادرش نمی‌دانست؟",
+        "ground_truth": "او نمی‌دانست که پدر و مادرش جادوگر بوده‌اند و از دنیای جادوگری اطلاعی نداشت.",
+        "question_type": "conceptual",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "چرا هری پس از ورود به دنیای جادوگری مشهور شد؟",
+        "ground_truth": "هری به دلیل اتفاقی که در کودکی برایش افتاده بود، در میان جادوگران مشهور بود.",
+        "question_type": "conceptual",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "چرا زندگی هری در هاگوارتز همیشه آرام نبود؟",
+        "ground_truth": "زیرا او با رازهای خطرناک، اشیای جادویی مرموز، مکان‌های ممنوعه، موجودات خطرناک و نقشه‌های ولدمورت روبه‌رو می‌شد.",
+        "question_type": "conceptual",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "سه شخصیت اصلی بیشتر ماجراهای داستان را در کنار چه کسانی تجربه می‌کنند؟",
+        "ground_truth": "هری بیشتر ماجراهای داستان را در کنار دو دوستش، ران ویزلی و هرماینی گرنجر، تجربه می‌کند.",
+        "question_type": "conceptual",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "تفاوت شخصیت ران و هرماینی چیست؟",
+        "ground_truth": "ران پسری مهربان از یک خانواده جادوگر است، در حالی که هرماینی به هوش زیاد و علاقه به مطالعه و یادگیری جادو شناخته می‌شود.",
+        "question_type": "comparison",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "تفاوت رفتار خانواده خاله هری با رفتار دوستانش در هاگوارتز چیست؟",
+        "ground_truth": "خانواده خاله با هری رفتار خوبی نداشتند و او را از خود جدا می‌دانستند، اما ران و هرماینی دوستان صمیمی او شدند و بیشتر ماجراها را همراهش تجربه کردند.",
+        "question_type": "comparison",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "تفاوت هدف هری و ولدمورت در داستان چیست؟",
+        "ground_truth": "هری تلاش می‌کند از دنیای جادوگری دفاع کند و جلوی نقشه‌های ولدمورت را بگیرد، اما ولدمورت به دنبال حکومت بر دنیای جادوگری با استفاده از جادوی سیاه است.",
+        "question_type": "comparison",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "چرا گریفیندور با شخصیت هری تناسب دارد؟",
+        "ground_truth": "گریفیندور به شجاعت و جسارت معروف است و هری نیز در داستان برای مقابله با خطرها و دفاع از دنیای جادوگری تلاش می‌کند.",
+        "question_type": "conceptual",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "چه ارتباطی میان هاگوارتز و رشد مهارت‌های هری وجود دارد؟",
+        "ground_truth": "هاگوارتز محیطی است که هری در آن جادوگری را یاد می‌گیرد و به‌تدریج مهارت‌های جادویی خود را افزایش می‌دهد.",
+        "question_type": "conceptual",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "هری چگونه از زندگی عادی خود وارد دنیای جادوگری شد؟",
+        "ground_truth": "هری که با خانواده خاله‌اش زندگی می‌کرد و از جادوگری اطلاعی نداشت، در یازده‌سالگی نامه‌ای از هاگوارتز دریافت کرد و با دنیای جادوگری آشنا شد.",
+        "question_type": "multi_hop",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "چگونه گذشته هری به شهرت او در دنیای جادوگری ارتباط پیدا می‌کند؟",
+        "ground_truth": "هری به دلیل اتفاقی که در کودکی برایش رخ داده بود، در میان جادوگران مشهور شده بود و با ورود به دنیای جادوگری متوجه شد که پدر و مادرش نیز جادوگر بوده‌اند.",
+        "question_type": "multi_hop",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "دوستی هری با ران و هرماینی چه نقشی در ماجراهای داستان دارد؟",
+        "ground_truth": "آن‌ها دوستان صمیمی هری هستند و بیشتر ماجراهای داستان را در کنار یکدیگر تجربه می‌کنند و برای مقابله با نقشه‌های ولدمورت تلاش می‌کنند.",
+        "question_type": "multi_hop",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "هری و دوستانش برای متوقف کردن نقشه‌های ولدمورت با چه خطرهایی روبه‌رو می‌شوند؟",
+        "ground_truth": "آن‌ها با اشیای جادویی مرموز، مکان‌های ممنوعه مدرسه و موجودات عجیب و خطرناک روبه‌رو می‌شوند.",
+        "question_type": "multi_hop",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "چه اتفاقی در سال‌های پایانی داستان باعث شکل‌گیری جنگ بزرگ می‌شود؟",
+        "ground_truth": "ولدمورت قدرتمندتر می‌شود و در نتیجه جنگ بزرگی میان جادوگران طرفدار او و کسانی که از دنیای جادوگری دفاع می‌کنند، شکل می‌گیرد.",
+        "question_type": "multi_hop",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "هری در پایان داستان برای نجات دنیای جادوگری چه کاری انجام می‌دهد؟",
+        "ground_truth": "هری با کمک دوستانش و دیگر جادوگران شجاع در برابر ولدمورت می‌ایستد و برای نجات هاگوارتز و دنیای جادوگری تلاش می‌کند.",
+        "question_type": "factual",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "چه ارزش‌هایی پیام اصلی داستان هری پاتر را تشکیل می‌دهند؟",
+        "ground_truth": "شجاعت، وفاداری، دوستی و عشق از ارزش‌های اصلی داستان هستند.",
+        "question_type": "conceptual",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "داستان هری پاتر چه تقابلی را به تصویر می‌کشد؟",
+        "ground_truth": "داستان تقابل میان خیر و شر و مبارزه با قدرت و جادوی تاریک را به تصویر می‌کشد.",
+        "question_type": "conceptual",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "چرا دوستی در داستان هری پاتر اهمیت دارد؟",
+        "ground_truth": "زیرا هری بیشتر ماجراهای خود را همراه ران و هرماینی تجربه می‌کند و برای مقابله با خطرها و نقشه‌های ولدمورت از همراهی دوستانش بهره می‌برد.",
+        "question_type": "conceptual",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "چه کسانی در جنگ پایانی در برابر طرفداران ولدمورت قرار می‌گیرند؟",
+        "ground_truth": "کسانی که از دنیای جادوگری دفاع می‌کنند، در برابر جادوگران طرفدار ولدمورت قرار می‌گیرند.",
+        "question_type": "factual",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "هاگوارتز چه امکاناتی برای یادگیری و زندگی دانش‌آموزان دارد؟",
+        "ground_truth": "این مدرسه کلاس‌های جادو، کتابخانه، سالن غذاخوری بزرگ و خوابگاه‌های دانش‌آموزی دارد.",
+        "question_type": "factual",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "چرا هری در ابتدا از دنیای جادوگری اطلاعی نداشت؟",
+        "ground_truth": "زیرا تا یازده‌سالگی با خانواده خاله‌اش زندگی می‌کرد و نمی‌دانست که خودش و پدر و مادرش جادوگر بوده‌اند.",
+        "question_type": "multi_hop",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "چه رابطه‌ای میان قدرت گرفتن ولدمورت و افزایش خطر برای هری وجود دارد؟",
+        "ground_truth": "با قدرتمندتر شدن ولدمورت، تهدیدهای دنیای جادوگری بیشتر می‌شود و هری باید همراه دوستانش در برابر او بایستد.",
+        "question_type": "multi_hop",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "چرا هری باید در برابر ولدمورت بایستد؟",
+        "ground_truth": "زیرا ولدمورت در گذشته تلاش کرده بود هری و خانواده‌اش را از بین ببرد و در ادامه نیز قصد تسلط بر دنیای جادوگری را دارد.",
+        "question_type": "multi_hop",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "چه ویژگی مشترکی میان هری و دوستانش در ماجراهای داستان دیده می‌شود؟",
+        "ground_truth": "آن‌ها در کنار یکدیگر با رازها و خطرهای مختلف روبه‌رو می‌شوند و برای متوقف کردن نقشه‌های ولدمورت تلاش می‌کنند.",
+        "question_type": "conceptual",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "چرا داستان هری پاتر فقط درباره جادو کردن نیست؟",
+        "ground_truth": "زیرا علاوه بر جادو و ماجراجویی، درباره دوستی، وفاداری، شجاعت، عشق و مبارزه میان خیر و شر نیز صحبت می‌کند.",
+        "question_type": "conceptual",
+        "answerable": true,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "آیا متن نام بازیگر نقش هری پاتر در فیلم‌ها را مشخص می‌کند؟",
+        "ground_truth": "خیر، نام بازیگر نقش هری پاتر در متن ذکر نشده است.",
+        "question_type": "unanswerable",
+        "answerable": false,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "نام نویسنده مجموعه کتاب‌های هری پاتر چیست؟",
+        "ground_truth": "نام نویسنده مجموعه کتاب‌های هری پاتر در متن ذکر نشده است.",
+        "question_type": "unanswerable",
+        "answerable": false,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "هری در کدام شهر متولد شده است؟",
+        "ground_truth": "محل تولد هری در متن مشخص نشده است.",
+        "question_type": "unanswerable",
+        "answerable": false,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "نام مدیر مدرسه هاگوارتز چیست؟",
+        "ground_truth": "نام مدیر مدرسه هاگوارتز در متن ذکر نشده است.",
+        "question_type": "unanswerable",
+        "answerable": false,
+        "source_file": "harry_potter.pdf"
+    },
+    {
+        "question": "هری در چه روز و ماهی متولد شده است؟",
+        "ground_truth": "تاریخ تولد هری در متن ذکر نشده است.",
+        "question_type": "unanswerable",
+        "answerable": false,
+        "source_file": "harry_potter.pdf"
+    }
+]
