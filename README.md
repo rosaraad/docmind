@@ -35,6 +35,7 @@ Instead of searching through documents manually, DocMind retrieves relevant info
 docmind-multi-rag/
 ├── app.py
 ├── rag/
+│   ├── __init__.py
 │   ├── pdf_processing.py
 │   ├── chunking.py
 │   ├── embeddings.py
@@ -47,6 +48,26 @@ docmind-multi-rag/
 │   └── app.js
 ├── notebooks/
 │   └── rag_tutorial.ipynb
+├── tests/
+│   ├── unit/
+│   │   ├── test_chunking.py
+│   │   ├── test_embeddings.py
+│   │   ├── test_generation.py
+│   │   ├── test_pdf_processing.py
+│   │   └── test_retrieval.py
+│   ├── integration/
+│   │   └── test_rag_pipeline.py
+│   ├── api/
+│   │   └── test_api.py
+│   └── evaluation/
+│       ├── documents/
+│       │   └── harry_potter.pdf
+│       ├── dataset.json
+│       ├── check_ragas.py
+│       ├── test_rag_evaluation.py
+│       ├── results.json
+│       └── evaluation_chart.png
+├── pytest.ini
 ├── requirements.txt
 └── README.md
 ```
