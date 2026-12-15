@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#20232b">
+
+    <title>DocMind | گفت‌وگو با اسناد</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <header class="topbar">
+
+        <a class="brand" href="/">
+            <span class="brand-mark">D</span>
+
+            <span>
+                Doc<span class="brand-accent">Mind</span>
+            </span>
+        </a>
+
+        <div class="top-label">
+            <span class="status-dot"></span>
+            دستیار هوشمند اسناد
+        </div>
+
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+
+            <div class="eyebrow">
+                YOUR DOCUMENTS, YOUR ANSWERS
+            </div>
+
+            <h1>
+                با اسنادت
+                <span>گفت‌وگو کن.</span>
+            </h1>
+
+            <p>
+                فایل‌های PDF خود را بارگذاری کن، سؤال بپرس
+                و پاسخ را همراه با منبع دقیق دریافت کن.
+            </p>
+
+        </section>
+
+
+        <section class="workspace card">
+
+            <div class="section-heading">
+
+                <span class="step">01</span>
+
+                <div>
+                    <h2>اسناد خود را بارگذاری کنید</h2>
+
+                    <p>
+                        می‌توانید چند فایل PDF را هم‌زمان اضافه کنید.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="dropzone" id="dropzone">
+
+                <input id="fileInput" type="file" accept=".pdf,application/pdf" multiple hidden>
+
+                <div class="upload-icon">↑</div>
+
+                <strong>
+                    فایل‌های PDF را اینجا رها کنید
+                </strong>
+
+                <p>
+                    یا برای انتخاب فایل از دکمه زیر استفاده کنید
+                </p>
+
+                <button id="browseButton" class="secondary-button" type="button">
+                    انتخاب فایل
+                </button>
+
+                <small>
+                    حداکثر حجم هر فایل: ۲۵ مگابایت
+                </small>
+
+            </div>
+
+
+            <div class="file-heading">
+
+                <span>فایل‌های بارگذاری‌شده</span>
+
+                <span class="count" id="fileCount">
+                    ۰ فایل
+                </span>
+
+            </div>
+
+            <div id="fileList" class="file-list">
+
+                <div class="empty-state">
+                    هنوز فایلی بارگذاری نشده است.
+                </div>
+
+            </div>
+
+
+            <div class="divider"></div>
+
+
+            <div class="section-heading">
+
+                <span class="step">02</span>
+
+                <div>
+                    <h2>سؤال خود را وارد کنید</h2>
+
+                    <p>
+                        سؤالتان را درباره محتوای فایل‌ها بنویسید.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <label for="question">
+                متن سؤال
+            </label>
+
+            <textarea id="question" rows="4" placeholder="مثلاً: مهم‌ترین نکات مطرح‌شده در این اسناد چیست؟"></textarea>
+
+
+            <div class="divider"></div>
+
+
+            <div class="section-heading">
+
+                <span class="step">03</span>
+
+                <div>
+                    <h2>اتصال به Gemini</h2>
+
+                    <p>
+                        کلید API خود را برای پردازش وارد کنید.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <label for="apiKey">
+                Gemini API Key
+            </label>
+
+            <div class="key-field">
+
+                <input id="apiKey" type="password" placeholder="خود را وارد کنید API کلید" autocomplete="off"
+                    spellcheck="false">
+
+                <button id="toggleKey" type="button">
+                    نمایش
+                </button>
+
+            </div>
+
+            <p class="privacy-note">
+                کلید API برای پردازش درخواست استفاده می‌شود
+                و در فایل‌ها یا پایگاه داده ذخیره نمی‌شود.
+            </p>
+
+
+            <button id="askButton" class="primary-button" type="button">
+
+                <span>دریافت پاسخ</span>
+
+                <span class="button-arrow">←</span>
+
+            </button>
+
+
+            <div id="notice" class="notice" hidden></div>
+
+        </section>
+
+
+        <section id="results" class="results" hidden>
+
+            <div class="results-heading">
+
+                <div>
+                    <div class="eyebrow">
+                        GENERATED RESPONSE
+                    </div>
+
+                    <h2>پاسخ DocMind</h2>
+                </div>
+
+                <span class="ready-badge">
+                    <span class="status-dot"></span>
+                    پاسخ آماده شد
+                </span>
+
+            </div>
+
+
+            <article class="answer-card">
+
+                <div class="card-label">
+                    ✦ پاسخ تولیدشده
+                </div>
+
+                <div id="answerText" class="answer-text"></div>
+
+            </article>
+
+
+            <div class="references-heading">
+
+                <div>
+                    <h3>منابع و شواهد بازیابی‌شده</h3>
+
+                    <p>
+                        متن دقیق بخش‌هایی از اسناد که برای پاسخ استفاده شده‌اند.
+                    </p>
+                </div>
+
+                <span id="refCount" class="count"></span>
+
+            </div>
+
+
+            <div id="references" class="references"></div>
+
+        </section>
+
+
+        <footer class="footer">
+            <div class="footer-copy">
+                <span>تمامی حقوق برای </span>
+                <a href="https://github.com/rosaraad" target="_blank" rel="noopener noreferrer">رزا راد</a>
+                <span> محفوظ است. © ۲۰۲۶</span>
+            </div>
+
+            <div class="footer-links">
+                <a href="https://github.com/rosaraad" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/rosa-raad/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+        </footer>
+
+
+
+    </main>
+
+
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+
+</body>
+
+</html>
