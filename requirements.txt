@@ -2,8 +2,10 @@ faiss-cpu==1.16.1
 fastapi==0.141.1
 google-genai==2.33.0
 httpx==0.28.1
+instructor[google-genai]
 itsdangerous==2.2.0
 Jinja2==3.1.6
+matplotlib
 numpy==2.2.6
 pymupdf==1.28.2
 pytest==9.1.1
