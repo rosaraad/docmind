@@ -1,4 +1,4 @@
-# 📄 DocMind Multi-RAG
+# 📄 DocMind
 
 **Ask questions. Explore documents. Find answers.**
 
