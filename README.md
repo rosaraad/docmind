@@ -10,6 +10,14 @@ Instead of searching through documents manually, DocMind retrieves relevant info
 
 [DocMind](https://docmind-multi-rag.onrender.com/)
 
+## 📸 Preview
+
+![DocMind Preview](./assets/desktop-preview.png)
+
+## 🎥 Demo
+
+![DocMind Demo](./assets/demo.gif)
+
 ## ✨ Features
 
 - Upload and process multiple PDF files.
@@ -34,6 +42,9 @@ Instead of searching through documents manually, DocMind retrieves relevant info
 ```text
 docmind-multi-rag/
 ├── app.py
+├── assets/
+│   ├── demo.gif
+│   ├── dekstop-preview.png
 ├── rag/
 │   ├── __init__.py
 │   ├── pdf_processing.py
